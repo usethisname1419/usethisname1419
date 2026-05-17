@@ -8,7 +8,7 @@ I'm available for hire and open to collaborations. If you'd like to support my o
 
 📬 Contact me via Telegram: @LTHCyber
 
-    BTC: bc1qtezfajhysn6dut07m60vtg0s33jy8tqcvjqqzk
+   
     ETH: 0xB139a7f6A2398fd4F50BbaC9970da8BE57E6F539
     
 PayPal: https://www.paypal.com/donate/?hosted_button_id=R5RAM9VH2DH44
