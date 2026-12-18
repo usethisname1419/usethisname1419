@@ -1,4 +1,4 @@
-Hi, I'm usethisusername 👋
+Hi, I'm usethisname1419 👋
 
 I'm a cybersecurity expert, CompTIA Security+ certified, and the proud owner of LTH Cybersecurity, based in Saskatchewan, Canada. I specialize in ransomware mitigation and hold certifications in ransomware mitigation strategies. I also studied cybersecurity at Masterschool, further enhancing my expertise in the field.
 
