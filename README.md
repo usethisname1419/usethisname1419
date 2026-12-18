@@ -13,6 +13,6 @@ I'm available for hire and open to collaborations. If you'd like to support my o
     
 PayPal: https://www.paypal.com/donate/?hosted_button_id=R5RAM9VH2DH44
 
-🤝 I'm open to collaborations and opportunities. Feel free to reach out via email at dereksamjohnston@gmail.com.
+
 
 Let's build a safer and more connected digital future together! 🌐🔒
